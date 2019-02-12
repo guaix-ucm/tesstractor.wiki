@@ -58,7 +58,7 @@ timesync: NTP
 
 The following section, `[mqtt]` is currently only valid for TESS photometers with USB/Serial connection.
 The support for SQM photometers will be added in the future. If you have a supported photometer, contact
-Jaime Zamorano <correo@ucm.es> to obtain the value of the password field. Otherwise, keep it disabled.
+Jaime Zamorano <jzamorano@fis.ucm.es> to obtain the value of the password field. Otherwise, keep it disabled.
 
 ```ini
 [mqtt]
@@ -90,11 +90,38 @@ With the edited configuration file, you can run the program in the command line 
 ```sh
 $ tesstractor -c config.ini
 ```
+### Running tesstractor with systemd
+If your distribution uses systemd, you can create a service file named `/etc/systemd/system/tesstractor.service`
+and then handle tesstractor as a service ([this guide](https://docs.fedoraproject.org/en-US/quick-docs/understanding-and-administering-systemd/index.html) can be helpful to understand the usage of systemd).
 
+The contents of the file are basically:
 
-### Todos
+```service
+[Unit]
+Description=TESStractor reader
+Requires=network.target
 
- - Write tests
+[Service]
+ExecStart=/path/to/tesstractor -c /path/to/config.ini
+
+[Install]
+WantedBy=default.target
+```
+If you installed tesstractor with a virtual environment, then you have to call tesstractor with
+the custom interpreter.
+
+```service
+[Unit]
+Description=TESStractor reader
+Requires=network.target
+
+[Service]
+ExecStart=/path/to/venv/bin/python /path/to/venv/bin/tesstractor -c /path/to/config.ini
+
+[Install]
+WantedBy=default.target
+```
+
 
 License
 ----
