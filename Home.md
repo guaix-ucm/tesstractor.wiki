@@ -1,3 +1,5 @@
+# Tesstractor
+
 Tesstractor is a software designed to read data from TESS photometers (http://tess.stars4all.eu/). It also reads data also from Unihedron SQM-LU photometers.
 
 The data from the TESS photometers can be:
@@ -56,7 +58,7 @@ timesync: NTP
 
 The following section, `[mqtt]` is currently only valid for TESS photometers with USB/Serial connection.
 The support for SQM photometers will be added in the future. If you have a supported photometer, contact
-Jaime Zamorano <jzamorano@fis.ucm.es> to obtain the value of the password field. Otherwise, keep it disabled.
+[Jaime Zamorano](mailto:jzamorano@fis.ucm.es) to obtain the value of the password field. Otherwise, keep it disabled.
 
 ```ini
 [mqtt]
