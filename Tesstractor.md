@@ -1,5 +1,3 @@
-# TESStractor
-
 Tesstractor is a software designed to read data from TESS photometers (http://tess.stars4all.eu/). It also reads data also from Unihedron SQM-LU photometers.
 
 The data from the TESS photometers can be:
