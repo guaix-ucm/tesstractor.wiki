@@ -6,7 +6,7 @@ The data from the TESS photometers can be:
   - Written to a file using the IDA format
   - Sent via MQTT to the STARS4ALL server
 
-In the case of SQM-LU, only the file output is supported. The STARS4ALL server doesn't handle the SQM data at the moment.
+In the case of SQM-LU, only the file output is supported. The STARS4ALL server doesn't handle the SQM data at the moment, but we are testing the procedure.
 
 ## Installation
 
