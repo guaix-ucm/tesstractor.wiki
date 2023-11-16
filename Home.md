@@ -43,16 +43,16 @@ Update the `[location]` section. The values here will appear in the data files.
 
 ```ini
 [location]
-contact_name: Sergio Pascual
-organization: UCM
-locality: Physics building
-province: Madrid
-country: ES
+contact_name: My Contact
+organization: My Organization
+locality: My Location
+province: My Province
+country: ZZ
 site: simulated
 latitude: -3.6919
 longitude: 40.4189
 elevation: 650
-timezone: 'Europe/Madrid'
+timezone: CET
 timesync: NTP
 ```
 
